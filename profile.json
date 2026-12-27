@@ -1,0 +1,106 @@
+{
+  "username": "AryanKedare",
+  "name": "Aryan Kedare",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Cybersecurity analyst",
+    "SOC and threat detection",
+    "GRC"
+  ],
+  "chips": [
+    "@AryanKedare",
+    "Dublin, Ireland"
+  ],
+  "headlines": [
+    "SOC monitoring and threat detection.",
+    "Vulnerability management, GRC and IAM.",
+    "Secure application development.",
+    "Machine learning for cybersecurity."
+  ],
+  "about": "Cybersecurity analyst in Dublin with 2.5+ years across SOC monitoring, GRC, IAM and vulnerability management. I've simulated and remediated Active Directory attacks, pentested and hardened web apps on AWS, and explored machine learning for threat detection.",
+  "now": "analysing IoT camera apps and protocols for Home Assistant.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/aryankedare",
+      "url": "https://www.linkedin.com/in/aryankedare"
+    },
+    {
+      "kind": "website",
+      "label": "Website",
+      "handle": "aryanprojects.live",
+      "url": "https://aryanprojects.live"
+    },
+    {
+      "kind": "email",
+      "label": "Email",
+      "handle": "aryankedare.ie@gmail.com",
+      "url": "mailto:aryankedare.ie@gmail.com"
+    }
+  ],
+  "tools": [
+    "kali",
+    "linux",
+    "py",
+    "bash",
+    "aws",
+    "azure",
+    "cloudflare",
+    "nginx",
+    "docker",
+    "postgres",
+    "ts",
+    "nextjs"
+  ],
+  "security": [
+    {
+      "title": "Detect",
+      "sub": "SOC and threat detection",
+      "items": [
+        "SIEM",
+        "Splunk",
+        "Wireshark"
+      ]
+    },
+    {
+      "title": "Test",
+      "sub": "vulnerabilities and pentesting",
+      "items": [
+        "Nessus",
+        "Qualys",
+        "Metasploit",
+        "Burp Suite"
+      ]
+    },
+    {
+      "title": "Govern",
+      "sub": "risk and compliance",
+      "items": [
+        "NIST CSF",
+        "ISO 27001",
+        "OWASP",
+        "GDPR"
+      ]
+    },
+    {
+      "title": "Protect",
+      "sub": "identity and access",
+      "items": [
+        "Active Directory",
+        "Azure AD",
+        "RBAC",
+        "MFA"
+      ]
+    },
+    {
+      "title": "Investigate",
+      "sub": "forensics and malware",
+      "items": [
+        "DFIR",
+        "Reverse engineering",
+        "Malware analysis"
+      ]
+    }
+  ]
+}
